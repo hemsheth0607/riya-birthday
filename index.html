@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday My Love ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="hearts" id="hearts"></div>
+
+  <header>
+    <h1>For Someone Special ❤️</h1>
+    <p>A little surprise made with love</p>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <p class="small-text">TODAY IS ALL ABOUT YOU</p>
+      <h2>Happy Birthday<br><span>My Beautiful Love!</span></h2>
+      <p class="description">
+        You make my world more beautiful.
+        Today, I celebrate you and all the happiness
+        you bring into my life.
+      </p>
+      <button onclick="showSurprise()">Open Your Surprise 🎁</button>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <h2>Our Beautiful Memories 📸</h2>
+    <p>Every picture holds a special moment.</p>
+
+    <div class="photo-grid">
+      <img src="images/photo1.jpg.jpeg" alt="Our memory">
+      <img src="images/photo2.jpg.jpeg" alt="Special memory">
+      <img src="images/photo3.jpg.jpeg" alt="Beautiful moment">
+      <img src="images/photo4.jpg.jpeg" alt="Happy memory">
+      <img src="images/photo5.jpg.jpeg" alt="Favourite picture">
+       <img src="images/photo6.jpg.jpeg" alt="Favourite pictures">
+        <img src="images/photo7.jpg.jpeg" alt="Favourite picturess">
+         <img src="images/photo8.jpg.jpeg" alt="Favourite pictures">
+    </div>
+  </section>
+
+  <section class="letter">
+    <h2>A Little Message For You 💌</h2>
+    <div class="letter-card">
+      <p>
+        My Love,
+        <br><br>
+        Happy Birthday! ❤️
+        <br><br>
+        You are one of the most beautiful parts
+        of my life. Your smile makes my day brighter,
+        and your happiness means everything to me.
+        <br><br>
+        I wish you endless happiness, success,
+        good health and beautiful memories.
+        Thank you for being you.
+        <br><br>
+        I love you so much! ❤️
+        <br><br>
+        Forever yours.
+      </p>
+    </div>
+  </section>
+
+  <section class="final-surprise">
+    <h2>One Last Surprise 💖</h2>
+    <p>There is something special I want to tell you...</p>
+    <button onclick="showLove()">Click Here ❤️</button>
+    <h3 id="loveMessage"></h3>
+  </section>
+
+  <div class="surprise-modal" id="surpriseModal" aria-hidden="true">
+    <div class="surprise-backdrop" onclick="closeSurprise()"></div>
+    <div class="surprise-card" role="dialog" aria-modal="true" aria-labelledby="surpriseTitle">
+      <button class="close-surprise" type="button" aria-label="Close surprise" onclick="closeSurprise()">×</button>
+      <div class="surprise-badge">🎂</div>
+      <h2 id="surpriseTitle">Happy Birthday, My Cutie Betuu! ❤️</h2>
+      <div class="surprise-message">
+        <p>First of all, a very very Happy Birthday to you! ❤️🥹</p>
+        <p>I honestly don't know where to start because there are so many beautiful memories with you that I'll always keep close to my heart.</p>
+        <p>Thank you for being my biggest supporter, for standing by me in every moment, for making me laugh even when I'm not in the mood, and for always guiding me whenever I need it. You are not just a part of my life; you are one of the most beautiful reasons behind my happiness.</p>
+        <p>From exploring almost every café in Ahmedabad ☕, our random night-outs 🌙, singing together at the Anuv Jain concert 🎶, making Navratri memories 💃, and late-night plans — every little moment with you has become a special memory for me.</p>
+        <p>Even the simplest moments become unforgettable when I'm with you. It's never just about the place or the plan; it's always about the person I'm sharing it with, and that's you. ❤️</p>
+        <p>Thank you for listening to my nonsense, laughing at my silly jokes, supporting my dreams, understanding me, and being there through my ups and downs.</p>
+        <p>I wish you a life full of happiness, success, love, good health and everything your heart desires. May your smile never fade, and may we create thousands more beautiful memories together — more cafés, more concerts, more night-outs and countless adventures! 🥹❤️</p>
+        <p class="surprise-highlight"><strong>You are my favourite person, my happiness, my partner in all the craziness, and one of my most precious memories.</strong></p>
+        <p>I hope this little surprise brings a big smile to your face, just like you always bring a smile to mine.</p>
+        <p class="birthday-signoff">Happy Birthday Once Again, My Cutie Betuu! ❤️🎀</p>
+        <p>Lots of love, hugs and endless memories! 🫂💕</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    Made with ❤️ just for you
+    <p>Happy Birthday, My Love! 🎂</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
